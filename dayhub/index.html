@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- SAVE AS: index.html · LOCATION: C:/MarvelApps/marvel_web_studio/site/dayhub/index.html
+     a copy made by C:/MarvelApps/marvel_web_studio/build_dayhub_pages.py from smarvel1963-ops.github.io/about/dayhub.html. Change that one.
+     About Day Hub: the public home page for Google's sign-in review (Scott 12/13 "Yes, ask them").
+     Plain HTML, no sign-in, no scripts. Google wants: what the app does, why it asks for Google data, the privacy link.
+     Keep the Google part the same as dayhub/privacy.html and the scopes in dayhub/app.js. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day Hub: your whole day on one screen</title>
+  <meta name="description" content="Day Hub is a daily planner by Marvel Corp. See what it does, how it uses your Google account if you connect one, and how to reach us.">
+  <link rel="canonical" href="https://sitesbymarvel.com/dayhub/">
+  <link rel="icon" type="image/png" href="dayhub-icon.png">
+  <style>
+    :root { --bg: #0b1020; --card: #141b33; --fg: #e8ecf8; --dim: #a8b3cf; --accent: #7dd3fc; --btn: #0369a1; --line: rgba(255,255,255,.14); }
+    @media (prefers-color-scheme: light) { :root { --bg: #f7f8fc; --card: #fff; --fg: #141a2e; --dim: #4b5675; --accent: #0369a1; --line: rgba(0,0,0,.14); } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 18px 56px; }
+    header { display: flex; gap: 16px; align-items: center; }
+    header img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+    h1 { font-size: 32px; line-height: 1.15; margin: 0; } h2 { font-size: 22px; line-height: 1.3; margin: 38px 0 8px; }
+    .by { color: var(--dim); margin: 2px 0 0; } .lead { font-size: 19px; margin: 20px 0; }
+    a { color: var(--accent); }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); }
+    .btn.main { background: var(--btn); color: #fff; border-color: transparent; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0 0; }
+    .pics img { width: 100%; height: auto; border-radius: 12px; display: block; }
+    ul { padding-left: 22px; margin: 8px 0; } li { margin: 6px 0; }
+    dl { margin: 12px 0 0; } dt { font-weight: 650; margin-top: 16px; } dd { margin: 2px 0 0; }
+    .note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 20px 0 0; }
+    .note p { margin: 0; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; } footer a { display: inline-block; padding: 6px 12px 6px 0; }
+  </style>
+</head>
+<body><main>
+  <header>
+    <img src="dayhub-icon.png" alt="" width="72" height="72">
+    <div><h1>Day Hub</h1><p class="by">A daily planner by Marvel Corp</p></div>
+  </header>
+
+  <p class="lead">Day Hub puts your plans, to-dos, bills and the weather on one screen, so you can see your whole day without opening five apps.</p>
+  <div class="btns">
+    <a class="btn main" href="https://smarvel1963-ops.github.io/dayhub/">Open Day Hub</a>
+    <a class="btn" href="privacy.html">Privacy policy</a>
+  </div>
+
+  <div class="pics">
+    <img src="dayhub-home.jpg" width="540" height="960" alt="Day Hub's Home screen with the weather, how ready the day is and what's next">
+    <img src="dayhub-today.jpg" width="540" height="960" alt="Day Hub's Today screen with the day's plans and weather, hour by hour">
+    <img src="dayhub-bills.jpg" width="540" height="960" alt="Day Hub's Money screen with the next bills and the next payday">
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><b>Your day at a glance.</b> Plans, to-dos, bills and today's weather, with what needs you most at the top.</li>
+    <li><b>Lists and routines.</b> Tick things off as you go, and turn your errands into one route.</li>
+    <li><b>Bills before payday.</b> See what's due before you get paid, and what's left after.</li>
+    <li><b>Reminders.</b> Bills, birthdays, appointments and when to leave.</li>
+  </ul>
+  <p>The planner is free, has no ads and needs no account. What you type stays on your phone unless you turn on something that sends it. Some extras, such as Google Calendar, backup and the AI helper, can be part of a paid plan.</p>
+
+  <h2>If you connect Google</h2>
+  <p>You don't have to. Day Hub works without a Google account. Each choice below is off until you turn it on in Day Hub's Settings, and Google asks you first.</p>
+  <dl>
+    <dt>Google Calendar</dt>
+    <dd>Day Hub makes a calendar called "My Hubs" in your account and keeps the plans, bills and shifts you add in Day Hub on it, so they show on your phone's calendar. It looks at the list of your calendars only to find My Hubs again. This doesn't let it open or change your other calendars.</dd>
+    <dt>Show my Google events</dt>
+    <dd>A separate choice. Day Hub reads the events on your main Google calendar and shows them next to your plans. It can also point out birthdays it finds there. It changes nothing on that calendar.</dd>
+    <dt>Backup</dt>
+    <dd>Day Hub saves a copy of your planner in a hidden app folder in your own Google Drive, so you can get it back on a new phone.</dd>
+    <dt>Google Sheet</dt>
+    <dd>Day Hub fills in a spreadsheet called "My Hubs" in your own Google Drive with your bills, spending, lists and to-dos. It can only see files it made itself.</dd>
+  </dl>
+  <p>Marvel Corp's other Hub apps, such as Money Hub and Home Hub, use this same sign-in. Google may show the Day Hub name when you connect one of them, and they share the "My Hubs" calendar and spreadsheet.</p>
+  <div class="note"><p>Your Google data goes straight between your phone and Google. There is one exception: if you show your Google events and use the AI helper, the titles, times and places of nearby events are sent to get your answer. We never sell your data, use it for ads or use it to train AI models. The <a href="privacy.html">privacy policy</a> has all the details.</p></div>
+
+  <h2>Turning it off</h2>
+  <p>Turn off any Google choice in Day Hub's Settings, or remove Day Hub from your Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The "My Hubs" calendar and spreadsheet are yours, so they stay until you delete them.</p>
+
+  <footer>
+    <p>Marvel Corp · <a href="mailto:smarvel1963@gmail.com">smarvel1963@gmail.com</a></p>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms</a>
+    <a href="https://smarvel1963-ops.github.io/hubs/">All Hub apps</a>
+    <a href="https://sitesbymarvel.com/">Sites by Marvel, a Marvel Corp company</a>
+  </footer>
+</main></body>
+</html>
